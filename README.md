@@ -15,7 +15,7 @@ LLM 으로 서비스를 만들다 보면 코드의 상당 부분이 글을 쓰�
 
 
 
-Table of Contents (목차)
+## Table of Contents (목차)
 
 서문: 들어가며
 
@@ -63,12 +63,12 @@ Table of Contents (목차)
 ## E-Book 구매
 
 - Yes24: https://www.yes24.com/product/goods/197288550
-- 교보문고: https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013625004
-- 알라딘: https://aladin.kr/p/whp5U
+- 교보문고: https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013813239
+- 알라딘: https://aladin.kr/p/jhVpo
 
 ## Github 코드: 
 
-https://github.com/no-wave/agentic-loop-engineering
+https://github.com/no-wave/jev-llm
 
 
 
