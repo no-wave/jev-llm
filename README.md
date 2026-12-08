@@ -1,7 +1,7 @@
 # Jev & Laya LLM 결정 모델 쿡북 with Python
 #### Jev에서 Laya 까지, LLM 시스템의 판단 설계·확률보정·온프레미스 증류 가이드
 
-<img src="https://beat-by-wire.gitbook.io/beat-by-wire/~gitbook/image?url=https%3A%2F%2F3055094660-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FYzxz4QeW9UTrhrpWwKiQ%252Fuploads%252F47X19t3a1GMC50M1UYg1%252FPhysicalAI-Series-01.png%3Falt%3Dmedia%26token%3D267aca04-0019-4c35-8e80-b3143df9559b&width=300&dpr=3&quality=100&sign=fabc06a7b589c7481be0f36b2c564cf8&sv=3" width="510" height="707"/>
+<img src="https://github.com/no-wave/jev-llm/blob/main/JevLaya-Cover%201.png" width="510" height="707"/>
 
 ## 책 소개
 
